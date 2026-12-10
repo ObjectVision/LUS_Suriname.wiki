@@ -1,0 +1,4 @@
+- [Home: the model](Home)
+- [Assignment](Assignment)
+- [Repository](https://github.com/ObjectVision/LUS_Suriname)
+- [LandUseModelling wiki](https://github.com/ObjectVision/LandUseModelling/wiki)
