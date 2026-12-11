@@ -90,11 +90,12 @@ Each time an Action of your part is required during this exercise, the symbol �
 The model should now display the blank starting page of the GeoDMS GUI, with the opened configuration and the GeoDMS version in the title bar. Beneath the title bar you find:
 
 - the menu bar with several pull down menus,
+- the address bar, which shows the path of the item you select,
 - a currently empty toolbar that can contain window-specific tools,
 - on the left hand side a TreeView that allows you to navigate through the spatial data collection,
 - in the middle a currently empty data view area (for displaying tables and maps),
 - on the right hand side the Detail Pages panel that shows detailed information about the item you select, and
-- at the bottom a status bar that can present hints and status information.
+- at the bottom an event log with the messages of the GeoDMS, and below it a status bar that can present hints and status information.
 
 We will concentrate on the TreeView, since that provides the easiest access to the model.
 
@@ -110,9 +111,11 @@ The *Land Use Scanner* contains a number of spatial data sets. These can be view
 - by activating (clicking on) the data layer and then simultaneously pressing the Ctrl+M key combination. This option will open a new map view window for every data layer.
 - by giving a right mouse-click on the data layer and selecting the Map View option from the appearing menu. This option will open a new map view window for every data layer.
 
-Note that a legend appears on the right hand side with the land use type, for the layer `model`, or with an indication (yes/no) if a cell is of the selected land use type or not. A last column in this legend contains the cell count for each class. Because the dimension of a cell is 250\*250 meters each cell equals 6.25 hectares. A right mouse-click on the layer in the legend gives a menu with the option Show Statistics, which shows some basic statistics of the layer.
+Note that a legend appears on the right hand side with the land use type, for the layer `model`, or with an indication (yes/no) if a cell is of the selected land use type or not. A last column in this legend contains the area of each class in km² (in GeoDMS 17 the number of cells). Because the dimension of a cell is 250\*250 meters each cell equals 6.25 hectares. A right mouse-click on the layer in the legend gives a menu with the option Show Statistics, which shows some basic statistics of the layer.
 
 The palette of a map layer can be edited with the option Edit Palette in that same menu, to change the classification and colour, but we will not spend time on that (information about this can be found in the GeoDMS documentation on https://geodms.nl).
+
+![The GeoDMS GUI with the map of the current land use, Present/LandUse/model (GeoDMS 20.31)](gui_map.png)
 
 3. The toolbar now contains several standard GIS-functions like:
 
@@ -139,6 +142,8 @@ Future scenarios and policy alternatives are implemented in the *Land Use Scanne
 Ⓐ 2. Inspect the definition of the suitability map that you opened by right-clicking on the appropriate data layer and selecting the Open in Editor option. You may also hit the Ctrl+E keys after selecting the data layer. This will open a text editor at the line of the script that defines the data layer you just opened. Note that this option will only work when you properly refer to the text editor of your choice. This reference is made in the Local machine Options, available from the Settings menu (Settings > Local machine Options). The options window has a section Configuration File Editor with a button with a folder icon, to select the program of your editor, and a button Set default parameters for editor, which fills in the parameters that the GeoDMS passes to the editor.
 
 We recommend Notepad++ (downloadable from https://notepad-plus-plus.org/downloads), which the GeoDMS Academy uses too. The GeoDMS installation also contains a GeoDMS language extension for Visual Studio Code. For Notepad++ the appropriate line number and file name are provided to the editor by means of the parameters (`"%F" -n%L`). Make sure that the correct pathname is used to refer to the location where the editor is installed.
+
+![The Local machine Options window, with the editor in the section Configuration File Editor](gui_local_machine_options.png)
 
 3. All the high_population suitability maps are defined in a single compact text file with the name `high_population.dms`, in the folder `cfg/demo/ScenarioComponents`. The file looks like this:
 
