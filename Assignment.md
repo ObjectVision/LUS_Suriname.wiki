@@ -35,7 +35,7 @@ In the *Land Use Scanner* the present situation is described by:
 - current (i.e. 2023) land use;
 - physical maps showing the physical characteristic of the grid cells: in this model elevation, slope, soil, flood depth, clay and sand share, soil pH, organic carbon and surface water are used;
 - material maps showing the location of the bauxite, gold and timber concessions and the mining scars;
-- accessibility maps, these maps provide a relative measure for accessibility to several phenomena, for example to roads, rivers and towns. The accessibility measure is a function of the landuse type of a location and the slope. The population within 10 km is also included;
+- accessibility maps, these maps provide a relative measure for accessibility to several phenomena, for example to roads, rivers, towns, seaports and ferries. The accessibility measure is a function of the landuse type of a location and the slope. The population within 10 km is also included;
 - policy maps showing operative (government) policies based on restrictions (yes or no); and
 - distance decay maps showing, around each cell, the share of each land-use type and the amount of recent forest loss and mining scars nearby.
 
@@ -160,6 +160,8 @@ container builtup
     + float32(0.0) * (max_elem(500[dollar_ha] - value(50  , dollar_ha) * Present/accessibility/Village,     0[dollar_ha]))
     + float32(0.0) * (max_elem(500[dollar_ha] - value(10  , dollar_ha) * Present/accessibility/materials,   0[dollar_ha]))
     + float32(0.0) * (max_elem(500[dollar_ha] - value( 5  , dollar_ha) * Present/accessibility/airport,     0[dollar_ha]))
+    + float32(0.0) * (max_elem(500[dollar_ha] - value( 5  , dollar_ha) * Present/accessibility/seaport,     0[dollar_ha]))
+    + float32(0.0) * (max_elem(500[dollar_ha] - value( 5  , dollar_ha) * Present/accessibility/ferry,       0[dollar_ha]))
     + float32(0.0) * Present/accessibility/population_10km * 500[dollar_ha];
 ```
 
@@ -295,6 +297,8 @@ Specify the relevance of each relevant dataset on a scale from 0.5 (minor import
 | | | population_10km | |
 | | other | materials | |
 | | | airport | |
+| | | seaport | |
+| | | ferry | |
 | physical | landscape | slope | |
 | | | elevation | |
 | | soiltype | soil | |

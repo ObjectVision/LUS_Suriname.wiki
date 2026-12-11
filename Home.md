@@ -54,7 +54,7 @@ The suitability of a cell for a land use type is the net benefit of that use in 
 |---|---|
 | CurrentLanduse | A bonus for the cells where the type is now; it keeps land use in place unless other factors outweigh it |
 | neighbourhood | The share of each land use type within 1 km (`pot_km1`) and 5 km (`pot_km5`), recent forest loss within 1 and 5 km, and the built-up share of the cell |
-| accessibility | Travel-cost distance to major and minor rivers, major and minor roads, towns, villages, raw materials and airports, and the population within 10 km |
+| accessibility | Travel-cost distance to major and minor rivers, major and minor roads, towns, villages, raw materials, airports, seaports and ferries, and the population within 10 km |
 | physical | Slope, elevation, soil type, river flood depth, clay and sand share, soil pH, organic carbon and surface water |
 | material | Gold, bauxite and timber concessions, mining scars and mining scars within 5 km |
 | policy | Protected areas |
