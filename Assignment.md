@@ -4,7 +4,7 @@ SPINlab, Vrije Universiteit Amsterdam, and Object Vision
 
 Looking into the future has fascinated mankind for ages. With the advent of computers we do not even need a crystal ball anymore to foresee how a country will look like in say 30 years time. Now, regular desktop pcs have enough computing power to help simulate future land use. All that is needed is a set of spatial data, modelling software and some thoughts on which spatial developments you expect are going to happen in the coming decades. The latter is of course the tricky part. By looking at current developments we may distil trends that are likely to continue for the coming 5 years, but looking much further is risky at best. Many uncertainties prevail: Will population growth come to a halt? Will economic development be slow? Will society prefer ecological sustainability or economic prosperity? What will be the role of the government in steering socio-economic developments?
 
-A much favoured approach to deal with the uncertainties relating to future spatial developments is the use of scenarios. By describing several opposing views on the future we can simulate a broad range of spatial developments, thus offering a full overview on possible land-use alterations. Each individual outlook for the future will not necessarily contain the most likely prospects, but as a whole the simulations provide the bandwidth of possible land-use changes. The individual scenarios should in fact not strive to be as probable as possible, but should stir the imagination and broaden the view on the future. Important elements are: plausible unexpectedness and informational vividness.
+A much favoured approach to deal with the uncertainties relating to future spatial developments is the use of scenarios. By describing several opposing views on the future we can simulate a broad range of spatial developments, thus offering a full overview on possible land-use alterations. Each individual outlook for the future will not necessarily contain the most likely prospects, but as a whole the simulations provide the bandwidth of possible land-use changes. The individual scenarios should in fact not strive to be as probable as possible, but should stir the imagination and broaden the view on the future. Important elements are: plausible unexpectedness and informational vividness (Xiang and Clarke, 2003).
 
 > *Simulating the future has only recently become part of science.*
 
@@ -12,7 +12,7 @@ In this assignment you will be asked to simulate future land use in Suriname wit
 
 ## Introducing the Land Use Scanner
 
-In this assignment we will use the *Land Use Scanner*, an integrated land-use model that has been used for various policy related research projects. Early applications include, amongst others, the simulation of future land use following different scenarios and the evaluation of alternatives for a new national airport. The model has been used in many outlooks on the future relating to a range of planning themes, such as: water management; climate change; the prospects of agricultural land use in the Netherlands; and the development and evaluation of regional spatial strategies. Apart from these Dutch applications, the model has also been applied in several European countries and also in Honduras and Bangladesh. The GeoDMS framework underlying Land Use Scanner is also used in the EU-ClueScanner model that was developed for the European Commission and that now covers the 27 member states of the European Union at a 100 meter resolution. For an extensive overview of all publications which are related to *Land Use Scanner*, the reader is referred to https://spinlab.vu.nl.
+In this assignment we will use the *Land Use Scanner*, an integrated land-use model that has been used for various policy related research projects. Early applications include, amongst others, the simulation of future land use following different scenarios (e.g. Borsboom-van Beurden et al., 2007) and the evaluation of alternatives for a new national airport (Scholten et al., 1999). The model has been used in many outlooks on the future relating to a range of planning themes, such as: water management (Dekkers and Koomen, 2007; De Moel et al., 2011); climate change (Koomen et al., 2008); the prospects of agricultural land use in the Netherlands (Koomen et al., 2005); and the development and evaluation of regional spatial strategies (Koomen et al., 2011). Apart from these Dutch applications, the model has also been applied in several European countries (Hoymann, 2010; Te Linde et al., 2011; Schotten et al., 2001) and also in Honduras and Bangladesh. The GeoDMS framework underlying Land Use Scanner is also used in the EU-ClueScanner model that was developed for the European Commission and that now covers the 27 member states of the European Union at a 100 meter resolution (Lavalle et al., 2011). A full account of the original model is provided by Hilferink and Rietveld (1999), whereas recent applications are documented in a book by Koomen and Borsboom-van Beurden (2011). For an extensive overview of all publications which are related to *Land Use Scanner*, the reader is referred to https://spinlab.vu.nl.
 
 The Land Use Scanner is a GIS-based model that simulates future land use. Unlike many other land-use models its objective is not to forecast the dimension of land-use change but rather to integrate and allocate future land-use claims from different sector-specific models. The model offers an integrated view on all types of land use. It deals with urban, natural and agricultural functions, distinguishing 11 land-use types. The model is grid-based and uses 4,029,750 cells of 250 by 250 meter to cover Suriname.
 
@@ -236,7 +236,7 @@ As soon as you draw the map of land use in 2050 (`Results/Discrete/LandUse/Model
 
 Now you are familiar with the model it is time to bring this new-found knowledge into practice. You are provided with a fully functional copy of the *Land Use Scanner* that already contains a basic reference to a socio-economic scenario. This scenario is based on the assumption that there will be a high increase in population. Scenario-specific land-use claims have been added to the model and all available spatial datasets are included in the suitability maps. There is also a variant for this scenario in which new infrastructure (a proposed road to Brazil and a planned dam) is developed. This is the high_population_new_infrastructure variant.
 
-Background reading. The original application of this model in 2012, with the proposed road to Brazil and the TapaJai hydropower plan, is described in chapter 4 of the book "What is the Future for Amazonia?".
+Background reading. For the original application of this model in 2012, with the proposed road to Brazil and the TapaJai hydropower plan, read chapter 4 of the book "What is the Future for Amazonia?": "Spatial implications of new road infrastructure for the use of land and resources in Suriname: Land Use Scanner", by Martin van der Beek, Ronnie Lassche and Mathilde Molendijk (see the reference list).
 
 The following two alternatives can be calculated
 
@@ -329,11 +329,46 @@ Finally, save the script and reopen the configuration (File > Reopen current Con
 
 ## References
 
-The references are listed in the Word version of this assignment, which the course provides.
+Please note that most of the listed references and additional information are available from https://spinlab.vu.nl.
+
+Borsboom-van Beurden, J.A.M., Bakema, A. and Tijbosch, H. (2007) A land-use modelling system for environmental impact assessment; Recent applications of the LUMOS toolbox. Chapter 16 in: Koomen, E., Stillwell, J., Bakema, A. and Scholten, H.J. (eds.), Modelling land-use change; progress and applications. Springer, Dordrecht, pp. 281–296.
+
+Dekkers, J.E.C. and Koomen, E. (2007) Land-use simulation for water management: application of the Land Use Scanner model in two large-scale scenario-studies. Chapter 20 in: Koomen, E., Stillwell, J., Bakema, A. and Scholten, H.J. (eds.), Modelling land-use change; progress and applications. Springer, Dordrecht, pp. 355–373.
+
+De Moel, H., Aerts, J.C.J.H. and Koomen, E. (2011) Development of flood exposure in the Netherlands during the 20th and 21st century. Global Environmental Change 21 (2): 620–627.
+
+De Nijs, T., Crommentuijn, L., Farjon, H., Leneman, H., Ligtvoet, W., De Niet, R. and Schotten, K. (2002) Vier scenario's van het Landgebruik in 2030, Achtergrondrapport bij de Nationale Natuurverkenning 2, RIVM rapport 408764 003, RIVM, Bilthoven.
+
+Hoymann, J. (2010) Spatial allocation of future residential land use in the Elbe River Basin, Environment and Planning B: Planning and Design 37(5): 911–928.
+
+Hilferink, M. and Rietveld, P. (1999) Land Use Scanner: An integrated GIS based model for long term projections of land use in urban and rural areas. Journal of Geographical Systems 1(2): 155–177.
+
+Koomen, E., Kuhlman, T., Groen, J. and Bouwman, A. (2005) Simulating the future of agricultural land use in the Netherlands. Tijdschrift voor Economische en Sociale Geografie 96 (2): 218–224.
+
+Koomen, E., Loonen, W. and Hilferink, M. (2008) Climate-change adaptations in land-use planning; a scenario-based approach. In: Bernard, L., Friis-Christensen, A. and Pundt, H. (eds.), The European Information Society; Taking Geoinformation Science One Step Further. Springer, Berlin, pp. 261–282.
+
+Koomen, E., Koekoek, A. and Dijk, E. (2011) Simulating land-use change in a regional planning context. Applied Spatial Analysis and Policy 4 (4): 223–247. doi: 10.1007/s12061-010-9053-5.
+
+Koomen, E and Borsboom-van Beurden, J. (2011) Land-use modelling in planning practice. GeoJournal Library Vol. 101, Springer, Dordrecht.
+
+Lavalle, C., Baranzelli, C., Batista e Silva, F., Mubareka, S., Rocha Gomes, C., Koomen, E. and Hilferink, M. (2011) A High Resolution Land use/cover Modelling Framework for Europe: introducing the EU-ClueScanner100 model. In: Murgante, B., Gervasi, O., Iglesias, A., Taniar, D., Apduhan, B.O. (eds.) Computational Science and Its Applications, ICCSA 2011, Part I, Lecture Notes in Computer Science vol. 6782, Springer-Verlag Berlin Heidelberg, pp: 60–75.
+
+Loonen, W. and Koomen, E. (2009) Calibration and validation of the Land Use Scanner allocation algorithms, PBL publication number 550026002, Netherlands Environmental Assessment Agency (PBL), Bilthoven.
+
+Scholten, H.J., Van de Velde, R., Rietveld, P. and Hilferink, M. (1999), Spatial information infrastructure for scenario planning: the development of a land use planner for Holland, In: Stillwell, J., S. Geertman, S. Openshaw (eds.), Geographical Information and Planning: 112–134, Springer-Verlag, Berlin.
+
+Schotten, C.G.J., Heunks, C., Wagtendonk, A.J., Buurman, J.J.G, De Zeeuw, C.J., Kramer, H. and Boersma, W.T. (2001) Simulating Europe in the 21st century. NRSP-2 report 00-22. BCRS, Delft.
+
+Te Linde, A.H., Bubeck, P., Dekkers, J.E.C., de Moel, H., Aerts, J.C.J.H. (2011) Future flood risk estimates along the river Rhine. Natural Hazards and Earth System Sciences 11: 459–473.
+
+Van der Beek, M., Lassche, R. and Molendijk, M. Spatial implications of new road infrastructure for the use of land and resources in Suriname: Land Use Scanner. Chapter 4 in: What is the Future for Amazonia?
+
+Xiang, W.N. and Clarke, K.C. (2003) *The use of scenarios in land-use planning*, Environment and Planning B 30: 885–909.
+
 
 ## Appendix 1 *Land Use Scanner* Background
 
-The *Land Use Scanner* employs two approaches to simulate the probability that a certain location is chosen for a specific land use. These two approaches, continuous and discrete, are described below in different paragraphs. An extensive discussion on both allocation approaches and a comparison of their performance is provided in a report that is listed in the Word version of this assignment.
+The *Land Use Scanner* employs two approaches to simulate the probability that a certain location is chosen for a specific land use. These two approaches, continuous and discrete, are described below in different paragraphs. An extensive discussion on both allocation approaches and a comparison of their performance is provided in a report by Loonen and Koomen (2009).
 
 A crucial variable for both approaches is the suitability $s_{cj}$ for land use of type j in grid cell c. This suitability can be interpreted to represent the net benefits (benefits minus costs) of land-use type j in cell c. The higher the benefits (suitability) for land-use type j, the higher the probability that the cell will be used for this type. The economic rationale that motivates this choice behaviour resembles the actual functioning of the land market. The model is furthermore constrained by two conditions: the overall demand for the land-use functions which is given in the initial claims and the total amount of land which is available for each function.
 
